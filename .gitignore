@@ -1,0 +1,13 @@
+# IDE
+.idea/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Saved model weights
+*.pth
+
+# OS
+.DS_Store
