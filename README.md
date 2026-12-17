@@ -35,4 +35,4 @@ The notebook downloads the [Text Document Classification Dataset](https://www.ka
 
 - Neriya Filber: [GitHub](https://github.com/NeriyaFilber), [LinkedIn](https://www.linkedin.com/in/neriya-filber-b67a872a5)
 - Talya Cohen: [GitHub](https://github.com/Ttalyacohen), [LinkedIn](https://www.linkedin.com/in/talya-cohen-659054354/)
-- Etiel Trabelsy
+- Itiel Trabelsy: [LinkedIn](https://www.linkedin.com/in/itiel-trabelsy/)
